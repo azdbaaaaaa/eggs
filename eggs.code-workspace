@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "screenplay"
+		},
+		{
+			"path": "doc"
+		},
+		{
+			"path": "../lemon"
+		}
+	],
+	"settings": {}
+}
